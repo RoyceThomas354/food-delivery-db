@@ -1,0 +1,14 @@
+1. Normalised (3NF) tables vs one flat table
+   Stored data, normalised : 217 KB
+   Stored data, flat table : 665 KB  (3.1x larger)
+   Rows to change if 'Biryani Junction' changes its name: normalised = 1, flat = 762
+
+2. Best-selling dish per restaurant: window function vs sub-query
+   Same answer: YES
+   ROW_NUMBER() window : 15.27 ms
+   Correlated sub-query: 7.23 ms
+
+3. Query time with and without indexes (average of 300 runs)
+   All orders of one customer     with index 0.107 ms | without 0.469 ms | speed-up 4.4x
+   All orders of one restaurant   with index 2.902 ms | without 2.601 ms | speed-up 0.9x
+   Menu of one restaurant         with index 0.021 ms | without 0.024 ms | speed-up 1.1x

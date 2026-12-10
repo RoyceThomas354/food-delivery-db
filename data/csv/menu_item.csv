@@ -1,0 +1,49 @@
+item_id,restaurant_id,name,price
+1,1,Paneer Butter Masala,240
+2,1,Dal Makhani,190
+3,1,Butter Naan,45
+4,1,Jeera Rice,140
+5,2,Masala Dosa,90
+6,2,Idli Vada,70
+7,2,Rava Dosa,100
+8,2,Filter Coffee,40
+9,3,Chicken Biryani,280
+10,3,Veg Biryani,210
+11,3,Mutton Biryani,360
+12,3,Raita,50
+13,4,Veg Hakka Noodles,180
+14,4,Chilli Chicken,240
+15,4,Fried Rice,170
+16,4,Manchurian,190
+17,5,Margherita Pizza,250
+18,5,Farmhouse Pizza,340
+19,5,Garlic Bread,130
+20,5,Pasta Alfredo,290
+21,6,Veg Burger,120
+22,6,Chicken Burger,170
+23,6,French Fries,90
+24,6,Cold Coffee,110
+25,7,Appam with Stew,180
+26,7,Fish Curry Meals,260
+27,7,Parotta,40
+28,7,Payasam,80
+29,8,Tandoori Chicken,320
+30,8,Paneer Tikka,260
+31,8,Garlic Naan,60
+32,8,Lassi,70
+33,9,Quinoa Salad,230
+34,9,Fruit Bowl,150
+35,9,Smoothie,140
+36,9,Grilled Paneer Wrap,190
+37,10,Pani Puri,60
+38,10,Pav Bhaji,120
+39,10,Bhel Puri,70
+40,10,Samosa,30
+41,11,Chocolate Cake Slice,140
+42,11,Gulab Jamun,80
+43,11,Brownie Sundae,190
+44,11,Ice Cream Tub,220
+45,12,Andhra Meals,200
+46,12,Gongura Chicken,290
+47,12,Pesarattu,110
+48,12,Buttermilk,30

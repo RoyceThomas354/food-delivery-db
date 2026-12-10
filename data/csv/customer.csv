@@ -1,0 +1,201 @@
+customer_id,name,phone,area
+1,Ananya Sharma,9800007919,Malleshwaram
+2,Vikram Reddy,9800015838,Koramangala
+3,Kabir Rao,9800023757,Malleshwaram
+4,Riya Rao,9800031676,HSR Layout
+5,Neha Sharma,9800039595,Indiranagar
+6,Rohan Reddy,9800047514,Koramangala
+7,Siddharth Singh,9800055433,Indiranagar
+8,Riya Reddy,9800063352,Malleshwaram
+9,Riya Gowda,9800071271,Koramangala
+10,Karthik Singh,9800079190,Whitefield
+11,Aarav Nair,9800087109,Malleshwaram
+12,Neha Menon,9800095028,Whitefield
+13,Kabir Reddy,9800102947,Whitefield
+14,Ananya Rao,9800110866,Jayanagar
+15,Ananya Menon,9800118785,Whitefield
+16,Kavya Iyer,9800126704,Indiranagar
+17,Karthik Das,9800134623,Indiranagar
+18,Aditya Rao,9800142542,HSR Layout
+19,Sneha Singh,9800150461,Whitefield
+20,Manoj Reddy,9800158380,Malleshwaram
+21,Rohan Sharma,9800166299,Malleshwaram
+22,Isha Iyer,9800174218,Indiranagar
+23,Isha Rao,9800182137,Jayanagar
+24,Vikram Patel,9800190056,Malleshwaram
+25,Priya Nair,9800197975,Whitefield
+26,Priya Reddy,9800205894,Malleshwaram
+27,Vikram Rao,9800213813,HSR Layout
+28,Meera Das,9800221732,Malleshwaram
+29,Isha Nair,9800229651,Jayanagar
+30,Aditya Iyer,9800237570,Malleshwaram
+31,Riya Reddy,9800245489,Malleshwaram
+32,Rahul Sharma,9800253408,Koramangala
+33,Diya Menon,9800261327,Jayanagar
+34,Vikram Rao,9800269246,Koramangala
+35,Manoj Menon,9800277165,Koramangala
+36,Pooja Gowda,9800285084,Malleshwaram
+37,Karthik Nair,9800293003,Whitefield
+38,Kabir Reddy,9800300922,Malleshwaram
+39,Riya Das,9800308841,Whitefield
+40,Manoj Gowda,9800316760,HSR Layout
+41,Aditya Menon,9800324679,Koramangala
+42,Kabir Das,9800332598,Jayanagar
+43,Rohan Sharma,9800340517,Indiranagar
+44,Kabir Nair,9800348436,Malleshwaram
+45,Neha Singh,9800356355,Indiranagar
+46,Aditya Gowda,9800364274,HSR Layout
+47,Karthik Das,9800372193,Whitefield
+48,Riya Sharma,9800380112,Malleshwaram
+49,Ananya Das,9800388031,Whitefield
+50,Rahul Rao,9800395950,Whitefield
+51,Neha Nair,9800403869,Jayanagar
+52,Aarav Iyer,9800411788,HSR Layout
+53,Meera Das,9800419707,Indiranagar
+54,Sneha Das,9800427626,HSR Layout
+55,Arjun Nair,9800435545,Whitefield
+56,Meera Das,9800443464,HSR Layout
+57,Aarav Singh,9800451383,Whitefield
+58,Pooja Sharma,9800459302,Indiranagar
+59,Priya Iyer,9800467221,Koramangala
+60,Diya Reddy,9800475140,HSR Layout
+61,Rohan Rao,9800483059,Malleshwaram
+62,Pooja Rao,9800490978,HSR Layout
+63,Kabir Nair,9800498897,Malleshwaram
+64,Pooja Das,9800506816,Koramangala
+65,Vikram Das,9800514735,HSR Layout
+66,Neha Reddy,9800522654,HSR Layout
+67,Arjun Iyer,9800530573,Jayanagar
+68,Priya Patel,9800538492,HSR Layout
+69,Karthik Rao,9800546411,Koramangala
+70,Isha Rao,9800554330,Whitefield
+71,Aarav Singh,9800562249,HSR Layout
+72,Isha Singh,9800570168,Koramangala
+73,Aarav Rao,9800578087,Malleshwaram
+74,Diya Reddy,9800586006,Indiranagar
+75,Diya Menon,9800593925,Indiranagar
+76,Siddharth Reddy,9800601844,Whitefield
+77,Pooja Reddy,9800609763,HSR Layout
+78,Kabir Singh,9800617682,HSR Layout
+79,Pooja Reddy,9800625601,Jayanagar
+80,Neha Reddy,9800633520,Indiranagar
+81,Ananya Gowda,9800641439,Whitefield
+82,Neha Gowda,9800649358,Jayanagar
+83,Diya Rao,9800657277,Indiranagar
+84,Aditya Menon,9800665196,Indiranagar
+85,Isha Reddy,9800673115,Koramangala
+86,Riya Patel,9800681034,Koramangala
+87,Neha Nair,9800688953,Whitefield
+88,Karthik Reddy,9800696872,Indiranagar
+89,Karthik Das,9800704791,Indiranagar
+90,Diya Das,9800712710,Indiranagar
+91,Rohan Reddy,9800720629,Koramangala
+92,Neha Patel,9800728548,Jayanagar
+93,Arjun Gowda,9800736467,Indiranagar
+94,Meera Gowda,9800744386,Indiranagar
+95,Aditya Iyer,9800752305,Jayanagar
+96,Sneha Gowda,9800760224,Malleshwaram
+97,Riya Patel,9800768143,Koramangala
+98,Arjun Iyer,9800776062,Koramangala
+99,Diya Singh,9800783981,Malleshwaram
+100,Riya Sharma,9800791900,Malleshwaram
+101,Rahul Sharma,9800799819,Indiranagar
+102,Manoj Patel,9800807738,HSR Layout
+103,Siddharth Nair,9800815657,Indiranagar
+104,Siddharth Rao,9800823576,Koramangala
+105,Rohan Singh,9800831495,Indiranagar
+106,Isha Gowda,9800839414,Indiranagar
+107,Manoj Reddy,9800847333,HSR Layout
+108,Kavya Sharma,9800855252,HSR Layout
+109,Rohan Gowda,9800863171,Malleshwaram
+110,Manoj Singh,9800871090,HSR Layout
+111,Rahul Iyer,9800879009,Koramangala
+112,Rahul Reddy,9800886928,Whitefield
+113,Aditya Nair,9800894847,Malleshwaram
+114,Sneha Patel,9800902766,Whitefield
+115,Rohan Sharma,9800910685,Jayanagar
+116,Kavya Singh,9800918604,Indiranagar
+117,Rohan Das,9800926523,Koramangala
+118,Siddharth Iyer,9800934442,Koramangala
+119,Priya Rao,9800942361,Koramangala
+120,Priya Iyer,9800950280,Koramangala
+121,Karthik Das,9800958199,Malleshwaram
+122,Sneha Singh,9800966118,Malleshwaram
+123,Siddharth Sharma,9800974037,Malleshwaram
+124,Riya Iyer,9800981956,Malleshwaram
+125,Ananya Nair,9800989875,Whitefield
+126,Ananya Rao,9800997794,Malleshwaram
+127,Riya Nair,9801005713,Whitefield
+128,Sneha Singh,9801013632,Koramangala
+129,Rahul Reddy,9801021551,Malleshwaram
+130,Vikram Das,9801029470,Jayanagar
+131,Vikram Sharma,9801037389,Indiranagar
+132,Neha Iyer,9801045308,Indiranagar
+133,Aarav Menon,9801053227,Koramangala
+134,Vikram Nair,9801061146,Malleshwaram
+135,Karthik Das,9801069065,Malleshwaram
+136,Neha Das,9801076984,Indiranagar
+137,Ananya Rao,9801084903,Malleshwaram
+138,Kabir Das,9801092822,Indiranagar
+139,Priya Singh,9801100741,HSR Layout
+140,Kabir Gowda,9801108660,Koramangala
+141,Diya Iyer,9801116579,Whitefield
+142,Diya Menon,9801124498,Koramangala
+143,Isha Rao,9801132417,Whitefield
+144,Riya Gowda,9801140336,HSR Layout
+145,Kabir Reddy,9801148255,Koramangala
+146,Meera Gowda,9801156174,Indiranagar
+147,Meera Menon,9801164093,Jayanagar
+148,Isha Iyer,9801172012,Koramangala
+149,Ananya Gowda,9801179931,Indiranagar
+150,Pooja Reddy,9801187850,Koramangala
+151,Karthik Menon,9801195769,Whitefield
+152,Isha Reddy,9801203688,Indiranagar
+153,Arjun Gowda,9801211607,Whitefield
+154,Vikram Rao,9801219526,Whitefield
+155,Priya Das,9801227445,Jayanagar
+156,Riya Menon,9801235364,Indiranagar
+157,Ananya Iyer,9801243283,Koramangala
+158,Manoj Iyer,9801251202,Indiranagar
+159,Ananya Singh,9801259121,Jayanagar
+160,Priya Menon,9801267040,Jayanagar
+161,Kavya Das,9801274959,Indiranagar
+162,Aditya Singh,9801282878,Koramangala
+163,Vikram Sharma,9801290797,Malleshwaram
+164,Neha Sharma,9801298716,HSR Layout
+165,Riya Reddy,9801306635,Whitefield
+166,Neha Rao,9801314554,Malleshwaram
+167,Rahul Singh,9801322473,Whitefield
+168,Ananya Iyer,9801330392,HSR Layout
+169,Sneha Gowda,9801338311,Whitefield
+170,Aditya Iyer,9801346230,HSR Layout
+171,Kabir Reddy,9801354149,Jayanagar
+172,Aditya Nair,9801362068,HSR Layout
+173,Manoj Iyer,9801369987,Jayanagar
+174,Riya Sharma,9801377906,Whitefield
+175,Sneha Reddy,9801385825,Jayanagar
+176,Manoj Singh,9801393744,Malleshwaram
+177,Rahul Patel,9801401663,Jayanagar
+178,Karthik Reddy,9801409582,HSR Layout
+179,Pooja Nair,9801417501,Malleshwaram
+180,Rohan Iyer,9801425420,HSR Layout
+181,Kavya Menon,9801433339,Indiranagar
+182,Isha Iyer,9801441258,Koramangala
+183,Arjun Nair,9801449177,Indiranagar
+184,Diya Reddy,9801457096,Jayanagar
+185,Kavya Rao,9801465015,Jayanagar
+186,Neha Singh,9801472934,Koramangala
+187,Aditya Patel,9801480853,Jayanagar
+188,Isha Nair,9801488772,Malleshwaram
+189,Aarav Rao,9801496691,Jayanagar
+190,Isha Nair,9801504610,Malleshwaram
+191,Siddharth Patel,9801512529,Indiranagar
+192,Riya Reddy,9801520448,Indiranagar
+193,Karthik Nair,9801528367,Jayanagar
+194,Siddharth Das,9801536286,HSR Layout
+195,Rahul Patel,9801544205,HSR Layout
+196,Siddharth Gowda,9801552124,HSR Layout
+197,Karthik Nair,9801560043,Malleshwaram
+198,Pooja Patel,9801567962,Whitefield
+199,Isha Iyer,9801575881,HSR Layout
+200,Pooja Reddy,9801583800,Whitefield

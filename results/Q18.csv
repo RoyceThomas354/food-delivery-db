@@ -1,0 +1,11 @@
+order_id,customer,restaurant,status,placed_at
+2405,Ananya Sharma,Burger Barn,PLACED,2026-11-30 21:33:36
+1890,Isha Reddy,Pizza Piazza,PLACED,2026-11-30 21:34:34
+1827,Siddharth Rao,Spice Route Kitchen,PLACED,2026-11-30 21:43:10
+2439,Manoj Menon,Pizza Piazza,PREPARING,2026-11-30 21:43:46
+2792,Karthik Nair,Biryani Junction,PREPARING,2026-11-30 21:43:53
+1654,Rohan Singh,Spice Route Kitchen,PREPARING,2026-11-30 21:48:19
+2957,Sneha Singh,Biryani Junction,PREPARING,2026-11-30 21:53:15
+2967,Neha Sharma,Malabar Coast,OUT_FOR_DELIVERY,2026-11-30 22:19:13
+2993,Manoj Reddy,Pizza Piazza,OUT_FOR_DELIVERY,2026-11-30 22:31:29
+1936,Riya Patel,Malabar Coast,OUT_FOR_DELIVERY,2026-11-30 23:25:23

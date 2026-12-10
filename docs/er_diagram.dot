@@ -1,0 +1,45 @@
+// ER diagram. Build the picture with:  dot -Tpng docs/er_diagram.dot -o docs/er_diagram.png
+digraph ER {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.5, ranksep=1.0, dpi=200];
+  node  [shape=plaintext, fontname="Helvetica", fontsize=11];
+  edge  [fontname="Helvetica", fontsize=10, color="#555555", arrowhead=none];
+
+  customer [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5">
+    <tr><td bgcolor="#dbe8f8"><b>CUSTOMER</b></td></tr>
+    <tr><td align="left"><u>customer_id</u> (PK)</td></tr>
+    <tr><td align="left">name</td></tr><tr><td align="left">phone (unique)</td></tr><tr><td align="left">area</td></tr></table>>];
+
+  restaurant [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5">
+    <tr><td bgcolor="#dbe8f8"><b>RESTAURANT</b></td></tr>
+    <tr><td align="left"><u>restaurant_id</u> (PK)</td></tr>
+    <tr><td align="left">name</td></tr><tr><td align="left">cuisine</td></tr><tr><td align="left">area</td></tr></table>>];
+
+  menu_item [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5">
+    <tr><td bgcolor="#dbe8f8"><b>MENU_ITEM</b></td></tr>
+    <tr><td align="left"><u>item_id</u> (PK)</td></tr>
+    <tr><td align="left">restaurant_id (FK)</td></tr><tr><td align="left">name</td></tr><tr><td align="left">price</td></tr></table>>];
+
+  partner [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5">
+    <tr><td bgcolor="#dbe8f8"><b>DELIVERY_PARTNER</b></td></tr>
+    <tr><td align="left"><u>partner_id</u> (PK)</td></tr>
+    <tr><td align="left">name</td></tr><tr><td align="left">phone (unique)</td></tr></table>>];
+
+  orders [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5">
+    <tr><td bgcolor="#fde3d3"><b>ORDERS</b></td></tr>
+    <tr><td align="left"><u>order_id</u> (PK)</td></tr>
+    <tr><td align="left">customer_id (FK)</td></tr><tr><td align="left">restaurant_id (FK)</td></tr>
+    <tr><td align="left">partner_id (FK)</td></tr><tr><td align="left">status</td></tr>
+    <tr><td align="left">placed_at</td></tr><tr><td align="left">delivered_at</td></tr></table>>];
+
+  order_item [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5">
+    <tr><td bgcolor="#fde3d3"><b>ORDER_ITEM</b></td></tr>
+    <tr><td align="left"><u>order_id</u> (PK, FK)</td></tr>
+    <tr><td align="left"><u>item_id</u> (PK, FK)</td></tr><tr><td align="left">quantity</td></tr><tr><td align="left">price</td></tr></table>>];
+
+  customer   -> orders     [label="places\n1 : N"];
+  restaurant -> orders     [label="receives\n1 : N"];
+  partner    -> orders     [label="delivers\n1 : N"];
+  restaurant -> menu_item  [label="has\n1 : N"];
+  orders     -> order_item [label="contains\n1 : N"];
+  menu_item  -> order_item [label="appears in\n1 : N"];
+}
